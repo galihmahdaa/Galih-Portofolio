@@ -83,12 +83,6 @@ const AdminLogin = () => {
             {isLoading ? "Logging in..." : "Login"}
           </Button>
         </form>
-
-        <div className="mt-6 text-center text-sm text-muted-foreground">
-          <p>Default credentials:</p>
-          <p>Username: <span className="text-primary">admin</span></p>
-          <p>Password: <span className="text-primary">admin</span></p>
-        </div>
       </Card>
     </div>
   );

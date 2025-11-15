@@ -88,19 +88,7 @@ const Navbar = () => {
                 </Link>
               );
             })}
-            
-            <Link to="/admin" className="ml-2">
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-primary to-pink-500 rounded-lg blur-md opacity-0 group-hover:opacity-75 transition-opacity duration-300 animate-pulse" />
-                <Button 
-                  variant="outline" 
-                  size="sm" 
-                  className="relative border-2 hover:border-primary/60 hover:bg-primary/10 transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg font-semibold"
-                >
-                  Admin
-                </Button>
-              </div>
-            </Link>
+          
           </div>
 
           {/* Mobile Menu Button with Animation */}
